@@ -3,7 +3,7 @@
 </p>
 
 ## About Me
-Hi! I'm **Sənan**, a focused **.NET Backend Developer** working with **ASP.NET Core & Clean Architecture** principles. I build **maintainable, scalable, and secure backend systems** with attention to architecture and performance.
+Hi! I'm **Sanan**, a focused **.NET Backend Developer** working with **ASP.NET Core & Clean Architecture** principles. I build **maintainable, scalable, and secure backend systems** with attention to architecture and performance.
 
 - Working with **C#, ASP.NET Core, and REST APIs**  
 - Applying **CQRS, N-Tier Architecture, and design patterns**  
